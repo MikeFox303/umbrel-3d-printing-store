@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "version": "1.4.2b1-daily.20261224",
-  "releaseTag": "v1.4.2b1-daily.20261224",
+  "version": "1.4.2b1-daily.20261225",
+  "releaseTag": "v1.4.2b1-daily.20261225",
   "image": "ghcr.io/maziggy/bambuddy:daily",
-  "digest": "sha256:fc5658e0bd8225a11686116ee73c7e3829440ae9e1ac1cbc34cbe58c74daaf92",
-  "immutableImage": "ghcr.io/maziggy/bambuddy:daily@sha256:fc5658e0bd8225a11686116ee73c7e3829440ae9e1ac1cbc34cbe58c74daaf92",
+  "digest": "sha256:6241181b006ad019aa13fee9232055f7b4b7378e527bc0cf18be540d03636237",
+  "immutableImage": "ghcr.io/maziggy/bambuddy:daily@sha256:6241181b006ad019aa13fee9232055f7b4b7378e527bc0cf18be540d03636237",
   "source": "github-prerelease+ghcr-daily",
   "testedPlatforms": [
     "linux/amd64",
